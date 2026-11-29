@@ -562,16 +562,16 @@ Linux sandboxes for AI agents, each a Firecracker microVM with its own kernel, c
 Sandboxes for AI agents, each a microVM with its own kernel, on kosa8 Cloud, on your own hosts, or on a Mac, Linux or Windows machine.
 
 - **Isolation:** microVM per sandbox, with its own kernel
-- **Key features:** Outbound allow-list enforced on the host, API keys injected by a host-side egress broker, human approval gates, tamper-evident hash-chained audit log, Docker-compatible API, MCP server (local, and remote at `api.kosa8.com/mcp`), sleep and wake on Cloud, checkpoint, rewind and fork on local hosts
-- **Cold start:** About 1 s on kosa8 Cloud (sandboxes kept warm)
-- **Max session:** Not specified (idle Cloud sandboxes sleep and wake on the next command)
-- **Snapshots / Forking:** Yes (snapshot + fork) on local hosts; sleep and wake on Cloud
+- **Key features:** Outbound allow-list enforced on the host, API keys added by a host-side egress broker (never inside the sandbox), human approval gates, hash-chained audit log with Ed25519 signatures, Docker-compatible CLI, MCP server (local, and remote at `api.kosa8.com/mcp`), fork into live copies (up to 1,000 per call on Cloud), checkpoint and rewind on local hosts
+- **Cold start:** 1.9 ms median create from the warm pool; 74 ms median snapshot restore (kosa8 benchmarks, 3 Nov 2026)
+- **Max session:** 60 min on the free Starter tier (then the sandbox sleeps, nothing is lost); not specified on paid plans
+- **Snapshots / Forking:** Yes (snapshot + fork)
 - **Stateful:** Yes
 - **GPU:** No
 - **BYOC / Self-host:** Yes (own hosts managed from the Cloud dashboard, or local install)
 - **SDKs:** Python (`kosa8`), TypeScript (`@kosa8/sdk`), Go (`github.com/kosa8ai/kosa8-go`), Ruby (`kosa8`), Java; CLI and MCP server
 - **License:** Proprietary (the Claude Code plugin is MIT)
-- **Pricing:** Free local tier after email sign-up; Cloud billed per second ($0.048 per vCPU-hour and $0.0154 per GB of RAM per hour in the EU), with $30 credit once a payment method is added; plans from $29/month
+- **Pricing:** Try free with no account at kosa8.com/try; Starter is free, no card, with $10 of one-time Cloud usage; plans from $29/month; usage above a plan billed per second ($0.048 per vCPU-hour, $0.0154 per GiB of RAM per hour)
 
 ---
 
