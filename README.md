@@ -574,6 +574,24 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [Heaven](https://heaven.dev)
+[Website](https://heaven.dev) | [Docs](https://heaven.dev/docs)
+
+Persistent Linux VMs with root for AI agents. Computers in a pool share its CPU, memory and storage, and never sleep when idle.
+
+- **Isolation:** Hardware virtual machine per Computer, with its own kernel, memory and disk
+- **Key features:** Pools of CPU, memory and storage shared by their Computers, HTTPS address per Computer (private by default), SSH and public ports, snapshots and copies, hourly backups to a separate location, integrations that keep GitHub and model API credentials outside the VM, MCP server, Claude Code, Codex, OpenCode and Pi preinstalled
+- **Cold start:** About 2 s to running, SSH about 1 s later
+- **Max session:** Unlimited (not put to sleep when idle)
+- **Snapshots / Forking:** Yes (snapshot + fork)
+- **Stateful:** Yes
+- **GPU:** No
+- **BYOC / Self-host:** No
+- **SDKs:** None; HTTP API, CLI (`heaven`) and MCP server
+- **Pricing:** $5 credit for new accounts; blocks of pooled capacity from $0.04 an hour or $20 a month (2 vCPU, 8 GiB, 100 GB storage, 500 GB egress)
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
