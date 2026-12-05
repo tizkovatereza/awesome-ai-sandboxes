@@ -217,6 +217,27 @@ Open-source CLI for sandboxed dev environments and AI coding agents. Sessions ru
 - **License:** Apache 2.0
 - **Pricing:** Free and open source (v0.5.4 public beta); "Minimal for Teams" listed as coming soon
 
+---
+
+### [kumoba](https://kumoba.dev)
+[Website](https://kumoba.dev) | [Docs](https://kumoba.dev/getting-started) | [GitHub](https://github.com/Parassharmaa/kumoba)
+
+Self-hosted VM sandboxes for AI agents on Apple silicon Macs and Linux with KVM, with a Linux desktop agents drive from the CLI.
+
+- **Isolation:** A VM with its own kernel per sandbox: libkrun (Hypervisor.framework on Apple silicon, KVM on Linux); macOS sandboxes use Apple's Virtualization framework
+- **Key features:** Linux desktop with Chromium that agents drive from the CLI (screenshot, UI tree, click, type, keys) with a browser live view, per-sandbox egress allowlists changeable while running, secrets the guest never sees, a log of every connection, macOS sandboxes on Apple silicon, fleet mode across hosts, export and import, agent skill
+- **Cold start:** About half a second to the first command on an Apple silicon Mac
+- **Max session:** Not specified
+- **Snapshots / Forking:** No
+- **Stateful:** Yes (sandboxes keep their disks across stop and start)
+- **GPU:** Not specified
+- **BYOC / Self-host:** Yes
+- **SDKs:** TypeScript (`kumoba`), Rust (`kumoba`), CLI (`kumoba`), HTTP API
+- **License:** Apache 2.0
+- **Pricing:** Free and open source (alpha)
+
+---
+
 ## Closed Source
 
 ### [Baponi](https://baponi.ai)
