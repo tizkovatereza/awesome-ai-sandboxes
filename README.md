@@ -574,6 +574,25 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [flockvm](https://flockvm.com)
+[Website](https://flockvm.com) | [Docs](https://flockvm.com/docs) | [Pricing](https://flockvm.com/pricing)
+
+Managed Firecracker microVM sandboxes for AI coding agents and CI jobs. Reached over SSH, paused with memory preserved, and billed per second.
+
+- **Isolation:** Firecracker microVMs on KVM with Jailer (dedicated Linux kernel, uid, chroot, cgroup v2, and `/30` tap per VM)
+- **Key features:** SSH access with root, Docker and systemd, memory-preserving pause/resume ($0 while paused), preinstalled coding agent CLIs (Claude Code, Codex, Gemini CLI, Cursor Agent, opencode) and Playwright, encrypted environments, REST API + CLI (`flockvm`) + remote MCP server, GitHub Actions runners (`runs-on: flockvm`), automated visual PR testing (PR Demos)
+- **Cold start:** ~1.1 s median (0.43–1.34 s create to SSH on Agent image)
+- **Max session:** Unlimited (no lifetime limit; VMs run until paused, stopped, or deleted)
+- **Snapshots / Forking:** Yes (snapshot only)
+- **Stateful:** Yes
+- **GPU:** No
+- **BYOC / Self-host:** No
+- **SDKs:** CLI (`flockvm` via npm), REST API, remote MCP server (no language SDK yet)
+- **License:** Proprietary
+- **Pricing:** 7-day free trial (25h VM time); $18/month plan credited in full as VM/CI usage, then prepaid wallet; billed per second from $0.016/h (`small`: 2 vCPU, 4 GB RAM); $0 while paused or stopped
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
