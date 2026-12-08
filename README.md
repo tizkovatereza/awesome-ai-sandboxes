@@ -217,6 +217,25 @@ Open-source CLI for sandboxed dev environments and AI coding agents. Sessions ru
 - **License:** Apache 2.0
 - **Pricing:** Free and open source (v0.5.4 public beta); "Minimal for Teams" listed as coming soon
 
+---
+
+### [boxfork](https://boxfork.dev)
+[Website](https://boxfork.dev) | [Docs](https://boxfork.dev/) | [GitHub](https://github.com/mvplab-ai/boxfork)
+
+Self-hosted sandbox service for AI agents: one binary on a Linux machine, gVisor-isolated CPU and GPU sandboxes with snapshot, fork and reset.
+
+- **Isolation:** gVisor (runsc); plain containers if gVisor is not installed
+- **Key features:** Snapshot, fork and reset (files), warm pools, whole-GPU sandboxes (NVIDIA, nvproxy), MCP server and model tool kit, Python and TypeScript SDKs, CLI, HTTP API, Kubernetes operator
+- **Cold start:** 139 ms create; 1.5 ms from a warm pool (median, nested arm64 test VM)
+- **Max session:** Configurable timeout; the default is 5 minutes when none is set, and `--max-timeout` has no limit by default
+- **Snapshots / Forking:** Yes (filesystem snapshot + fork; files only, not memory or running processes)
+- **Stateful:** Yes (with volumes)
+- **GPU:** Yes (one NVIDIA L4 proven)
+- **BYOC / Self-host:** Yes (self-host only)
+- **SDKs:** Python (`boxfork` on PyPI), TypeScript (in repo), CLI
+- **License:** Apache 2.0
+- **Pricing:** Free and open source; self-hosted only
+
 ## Closed Source
 
 ### [Baponi](https://baponi.ai)
