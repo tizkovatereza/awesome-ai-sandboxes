@@ -574,6 +574,25 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [InstaBox](https://instabox.sh)
+[Website](https://instabox.sh) | [Docs](https://instabox.sh/docs)
+
+Managed cloud sandbox SDK for AI agents and CI running Linux Firecracker microVMs, dedicated Apple Silicon macOS, per-second NVIDIA GPUs, and Android 14.
+
+- **Isolation:** Firecracker microVMs (Debian 13 default) with outbound secrets proxy; dedicated Apple Silicon for macOS
+- **Key features:** RAM-preserving auto-pause and wake-on-use over HTTP/SSH on Linux, outbound secrets proxy, macOS 26 Tahoe sandboxes and per-second CI runners, Android 14 with `adb`, per-second NVIDIA GPUs, MCP server
+- **Cold start:** Not specified
+- **Max session:** Not specified
+- **Snapshots / Forking:** Yes (snapshot + fork)
+- **Stateful:** Yes
+- **GPU:** Yes (T4, L4, RTX 5090, A100-40GB, RTX PRO 6000 Blackwell, H100 PCIe)
+- **BYOC / Self-host:** No
+- **SDKs:** Python (`instabox-sdk`), CLI (`instabox`), HTTP API, MCP
+- **License:** Proprietary
+- **Pricing:** Free tier (1 Linux machine, 4 vCPU / 8 GiB, 20 GiB disk); Pro $20/mo ($20 usage credit); Linux $0.004/vCPU-hr + $0.00225/GiB-hr ($0.034/hr for 4 vCPU / 8 GiB); macOS sandboxes $0.50/hr ($12 24h min); macOS CI $0.04/min (no 24h min); GPUs from $0.49/hr
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
