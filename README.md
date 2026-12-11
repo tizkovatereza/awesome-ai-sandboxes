@@ -574,6 +574,25 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [Floo](https://getfloo.com/sandboxes)
+[Website](https://getfloo.com) | [Docs](https://getfloo.com/sandboxes) | [Pricing](https://getfloo.com/pricing)
+
+Hybrid sandboxes for AI agents. Edit workspace files with the VM off; a Firecracker microVM starts on the same files to run code.
+
+- **Isolation:** Firecracker microVMs with their own kernel, hosted on Google Cloud
+- **Key features:** Hybrid workspace edits with the VM off, Firecracker VM starts on demand to run commands, files and installed packages persist when the VM stops, pause and resume with memory and processes, Python SDK API follows Modal's sandbox API, per-second billing while a machine runs, no additional compute charge for workspace file edits
+- **Cold start:** 0.26s median first command on a new sandbox (boots its VM from a snapshot, measured from the SDK including network)
+- **Max session:** Not specified
+- **Snapshots / Forking:** Not specified
+- **Stateful:** Yes
+- **GPU:** Not specified
+- **BYOC / Self-host:** Yes (Enterprise)
+- **SDKs:** Python (`floo-sandbox`)
+- **License:** Proprietary
+- **Pricing:** Sandboxes on Pro ($25/month, 7-day free trial) and up; $0.045 per vCPU-hour and $0.015 per GiB-hour of memory, billed by the second while attached
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
