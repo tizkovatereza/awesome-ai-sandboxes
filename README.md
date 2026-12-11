@@ -581,7 +581,7 @@ Mobile sandboxes for AI agents: cloud Android 14 phones, iOS simulators (iPhone 
 
 - **Isolation:** Each phone is its own Android sandbox; no public ADB or shell, and phones can't reach each other
 - **Key features:** Android 14 arm64 phones, iOS simulators and real Android devices on the same API, screen as numbered UI elements or screenshot, up to 20 taps/typing/swipes per call, APK and split-bundle install from bytes or a URL, park and resume keeping apps and data, timezone/locale/GPS/proxy per phone, app logs, file push/pull, screen recording, hosted MCP server with 25 tools, iOS builds from source (`build_app`), Maestro flows
-- **Cold start:** 1.35 s to first screenshot for a cloud Android phone, handed over pre-booted (median of 10, [22 November 2026 benchmark](https://mobilebox.dev/benchmarks), boot time not billed)
+- **Warm start:** 1.35 s to first screenshot for a cloud Android phone, handed over pre-booted (median of 10, [22 November 2026 benchmark](https://mobilebox.dev/benchmarks), boot time not billed)
 - **Max session:** 15 min by default, up to 3h (`max_duration`)
 - **Snapshots / Forking:** Yes (`clone_phone` copies a parked phone with its apps, data and logins into up to 10 new phones)
 - **Stateful:** Yes
@@ -589,7 +589,7 @@ Mobile sandboxes for AI agents: cloud Android 14 phones, iOS simulators (iPhone 
 - **BYOC / Self-host:** No
 - **SDKs:** REST API (OpenAPI at `https://mobilebox.dev/openapi.json`), MCP server (hosted at `https://mobilebox.dev/mcp`), Python (`mobilebox`, `langchain-mobilebox`), npm (`mobilebox`), examples in Python, TypeScript and curl
 - **License:** Proprietary (examples MIT)
-- **Pricing:** free credit for new workspaces; per ready phone-minute, billed per second, one-minute minimum: cloud Android $0.01 (large $0.02), real Android $0.01, iPhone and iPad $0.03; parked phones free
+- **Pricing:** $5 starter credit, then $10/month ($10 of phone time) or $100/month ($100 of phone time and more phones at once). Usage billed per second: cloud Android $0.01/min (large $0.02), iPhone and iPad simulators $0.03/min, iOS cloud builds $0.05/min; real Android custom; parked phones free
 
 ---
 
