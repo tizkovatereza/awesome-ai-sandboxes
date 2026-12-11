@@ -574,6 +574,25 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [Depot Sandboxes](https://depot.dev/docs/sandboxes/overview)
+[Website](https://depot.dev) | [Docs](https://depot.dev/docs/sandboxes/overview) | [GitHub](https://github.com/depot)
+
+Isolated Linux microVMs for running code, tests and agents, created and controlled from a Node.js SDK.
+
+- **Isolation:** Linux microVM on a bare-metal compute host
+- **Key features:** x86-64 or ARM64, Docker inside the sandbox, custom images, streamed command output and durable logs, filesystem API, organization secrets as environment variables, private networking through Tailscale, build cache configured for supported tools
+- **Cold start:** Not specified
+- **Max session:** Configurable timeout; no fixed cap specified in the docs
+- **Snapshots / Forking:** Yes (snapshot only)
+- **Stateful:** Ephemeral
+- **GPU:** Not specified
+- **BYOC / Self-host:** Not specified
+- **SDKs:** Node.js (`@depot/sandbox`)
+- **License:** Proprietary
+- **Pricing:** Developer plan $20/month includes 2,000 sandbox minutes (shared with Depot CI, Managed Agents and Review Agents compute); additional compute $0.00005 per vCPU-second, billed per second; 7-day free trial
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
