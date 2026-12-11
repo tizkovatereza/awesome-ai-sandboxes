@@ -580,7 +580,7 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 Persistent Windows virtual machines for AI agents running Office, desktop apps, browser tasks and tests through MCP, SDKs or the API.
 
 - **Isolation:** Full Windows virtual machines, each with its own encrypted disk and key ([source](https://usepanes.com/#security))
-- **Key features:** Windows desktop apps and Edge, Office-ready templates, signed-in desktop PowerShell, screenshots and mouse/keyboard, file transfer, private browser viewer, hosted/stdio MCP, stop/resume ([docs](https://usepanes.com/docs), [real Excel-to-PowerPoint workflow](https://usepanes.com/examples/excel-to-powerpoint))
+- **Key features:** Windows desktop apps and Edge, desktop Office installed on the 16 GB size (activates with the user's own eligible Microsoft 365 plan), signed-in desktop PowerShell, screenshots and mouse/keyboard, file transfer, private browser viewer, hosted/stdio MCP, stop/resume ([docs](https://usepanes.com/docs), [real Excel-to-PowerPoint workflow](https://usepanes.com/examples/excel-to-powerpoint))
 - **Cold start:** About one minute to create; about 15 seconds to resume in the provider's tests ([source](https://usepanes.com/docs#quickstart))
 - **Max session:** Not specified; 15-minute idle auto-stop by default, configurable or disabled ([source](https://usepanes.com/docs#auto-stop))
 - **Snapshots / Forking:** Yes (snapshot + fork); protected workstations refuse copies ([source](https://usepanes.com/docs#snapshots))
@@ -589,7 +589,7 @@ Persistent Windows virtual machines for AI agents running Office, desktop apps, 
 - **BYOC / Self-host:** Not specified
 - **SDKs:** Python, TypeScript, REST API; SDK downloads and hosted/stdio MCP setup in the [docs](https://usepanes.com/docs#sdks)
 - **License:** Hosted service license not specified; public [example code is MIT](https://github.com/logancsack/panes-office-workflows/blob/main/LICENSE)
-- **Pricing:** Prepaid usage, billed by the second: $0.33/hour for 2 vCPU / 4 GB, $0.40/hour for 2 vCPU / 8 GB, $0.75/hour for 4 vCPU / 16 GB ([source](https://usepanes.com/#pricing))
+- **Pricing:** Prepaid usage, billed by the second: $0.33/hour for 2 vCPU / 4 GB, $0.75/hour for 4 vCPU / 16 GB; stopped computers cost nothing ([source](https://usepanes.com/#pricing))
 
 ---
 
