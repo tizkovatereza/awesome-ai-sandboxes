@@ -574,6 +574,24 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [Disposable Computer](https://disposable.computer)
+[Website](https://disposable.computer) | [Docs](https://disposable.computer/docs)
+
+Linux virtual machines for AI agents: created with one API or MCP call, used for commands, files and desktops, then deleted.
+
+- **Isolation:** Virtual machine per computer, each on its own slice of the network
+- **Key features:** Ubuntu 26.04 with root access, desktop and Chromium browser images (screenshots, mouse and keyboard input, live screen in the console), an image with coding agents preinstalled, idle pause with memory kept that wakes on the next API call, copies of a running computer with its memory and processes, growing a running computer usually without a restart, networking (private networks, public ports, web ports with custom domains), outbound controls (host allowlists, secrets added at the network exit, lockdown)
+- **Cold start:** Not specified
+- **Max session:** Unlimited (optional timer)
+- **Snapshots / Forking:** Yes (snapshot + fork)
+- **Stateful:** Yes
+- **GPU:** No
+- **BYOC / Self-host:** No
+- **SDKs:** None yet (REST API and MCP server)
+- **Pricing:** $5 free trial credit after a card check; prepaid balance billed by the minute at $0.0035 per vCPU, $0.002 per GB of memory and $0.0001 per GB of disk an hour; from $0.0065/hour (1 vCPU, 1 GB, 10 GB)
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
