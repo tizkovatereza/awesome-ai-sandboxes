@@ -574,6 +574,25 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [bead](https://bead.run)
+[Website](https://bead.run) | [Docs](https://docs.bead.run) | [Pricing](https://bead.run/pricing)
+
+Cloud Linux microVMs for AI agents, with an E2B-compatible API, snapshots, forks and pause/resume.
+
+- **Isolation:** Linux microVM with its own kernel
+- **Key features:** E2B-compatible API, pause/resume keeping disk, memory and running processes, snapshots with restore and fork, custom templates from public container images or captured machines, authenticated preview URLs and SSH access, nested KVM, cloud worktrees and swarms of machines, GitHub Actions runners
+- **Cold start:** Not specified
+- **Max session:** Not specified (timeout defaults to 300 s and is adjustable; with auto-pause the machine pauses at the deadline)
+- **Snapshots / Forking:** Yes (snapshot + fork)
+- **Stateful:** Yes
+- **GPU:** Not specified
+- **BYOC / Self-host:** No
+- **SDKs:** JavaScript/TypeScript (`e2b`) and Python (`e2b`) with `E2B_DOMAIN=bead.run`, CLI (`bead`), HTTP API, MCP server (`bead-mcp`)
+- **License:** Proprietary
+- **Pricing:** Free trial with $100 credit for 30 days, no card (xs and small machines, up to 2 running at once); then prepaid credit, no plans or subscriptions; idle CPU free, busy CPU $0.0045 per vCPU-hour, memory $0.0035 per GiB-hour while running, kept storage $0.06 per GiB-month
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
