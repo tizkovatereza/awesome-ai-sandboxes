@@ -217,6 +217,25 @@ Open-source CLI for sandboxed dev environments and AI coding agents. Sessions ru
 - **License:** Apache 2.0
 - **Pricing:** Free and open source (v0.5.4 public beta); "Minimal for Teams" listed as coming soon
 
+---
+
+### [Tuist Sandboxes](https://tuist.dev/en/docs/guides/features/sandboxes?utm_source=awesome-ai-sandboxes&utm_medium=referral&utm_campaign=sandbox-integrations)
+[Website](https://tuist.dev/en/docs/guides/features/sandboxes?utm_source=awesome-ai-sandboxes&utm_medium=referral&utm_campaign=sandbox-integrations) | [Docs](https://tuist.dev/en/docs/guides/features/sandboxes?utm_source=awesome-ai-sandboxes&utm_medium=referral&utm_campaign=sandbox-integrations) | [GitHub](https://github.com/tuist/tuist)
+
+Linux and macOS virtual machines for coding agents, one per session, that pause when idle and resume with their files intact.
+
+- **Isolation:** Virtual machines (Linux on Ubuntu 24.04; macOS on Apple silicon with Xcode)
+- **Key features:** macOS sandboxes with a chosen Xcode and the iOS Simulator, pause and resume, snapshots, exposed HTTP ports with authenticated URLs, per-repository prebuilt Macs, MCP server, build cache shared with CI
+- **Cold start:** Not specified
+- **Max session:** 1 day per lifetime (default 2h), extendable
+- **Snapshots / Forking:** Yes (snapshot only)
+- **Stateful:** Yes
+- **GPU:** Not specified
+- **BYOC / Self-host:** Not specified
+- **SDKs:** CLI (`tuist sandbox`), REST API, MCP; Python (`langchain-tuist`, `tuist-smolagents`); TypeScript (`@tuist/ai-sdk-sandbox`, `@tuist/mastra-sandbox`, `@tuist/deepagents-sandbox`)
+- **License:** MPL 2.0 (server), MIT (CLI and SDKs)
+- **Pricing:** Free monthly minutes (100 macOS, 2,500 Linux); then $0.05 per minute on macOS, per vCPU-hour plus GiB-hour on Linux; paused sandboxes are free
+
 ## Closed Source
 
 ### [Baponi](https://baponi.ai)
