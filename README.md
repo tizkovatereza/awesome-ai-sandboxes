@@ -574,6 +574,24 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [Zipbox](https://zipbox.ai)
+[Website](https://zipbox.ai) | [Docs](https://zipbox.ai/docs/api) | [GitHub](https://github.com/tribes-protocol/zipbox-sdks)
+
+Long-lived Linux sandboxes for AI agents. Each is a Firecracker microVM with its own kernel and a full desktop, driven by SDK, CLI or MCP.
+
+- **Isolation:** Firecracker microVM on KVM
+- **Key features:** Full Linux desktop with a browser and `screenshot()`, pause and resume with the disk kept (paused boxes bill $0), fork a box's disk into a new box, PTY with reconnect, SSH over IPv6, public HTTPS preview URL per port, hosted MCP server with OAuth, provider API keys injected at the edge and never stored on the box
+- **Cold start:** Usually seconds (claims a pre-warmed machine)
+- **Max session:** Unlimited (no idle timeout; a box runs until you pause it)
+- **Snapshots / Forking:** Yes (fork only; copies the disk, not memory)
+- **Stateful:** Yes
+- **GPU:** No
+- **BYOC / Self-host:** No
+- **SDKs:** TypeScript (`@zipbox/sdk`), Python (`zipbox`), Go (`github.com/tribes-protocol/zipbox-go`), Rust (`zipbox`), CLI
+- **Pricing:** Prepaid credits, no subscription; free credits for new accounts that add a card; billed per second while running, from $0.0068/hr (1 vCPU, 2 GB RAM)
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
