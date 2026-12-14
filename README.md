@@ -581,7 +581,7 @@ Linux virtual machines for AI agents: created with one API or MCP call, used for
 
 - **Isolation:** Virtual machine per computer, each on its own slice of the network
 - **Key features:** Ubuntu 26.04 with root access, desktop and Chromium browser images (screenshots, mouse and keyboard input, live screen in the console), an image with coding agents preinstalled, idle pause with memory kept that wakes on the next API call, copies of a running computer with its memory and processes, growing a running computer usually without a restart, networking (private networks, public ports, web ports with custom domains), outbound controls (host allowlists, secrets added at the network exit, lockdown)
-- **Cold start:** Not specified
+- **Cold start:** Usually under 1 s (a paused computer waits for each image); a few seconds when none is waiting
 - **Max session:** Unlimited (optional timer)
 - **Snapshots / Forking:** Yes (snapshot + fork)
 - **Stateful:** Yes
