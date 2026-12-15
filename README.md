@@ -589,7 +589,7 @@ Mobile sandboxes for AI agents: cloud Android 14 phones, iOS simulators (iPhone 
 - **BYOC / Self-host:** No
 - **SDKs:** REST API (OpenAPI at `https://mobilebox.dev/openapi.json`), MCP server (hosted at `https://mobilebox.dev/mcp`), Python (`mobilebox`, `langchain-mobilebox`), npm (`mobilebox`), examples in Python, TypeScript and curl
 - **License:** Proprietary (examples MIT)
-- **Pricing:** $5 starter credit, then $10/month ($10 of phone time) or $100/month ($100 of phone time and more phones at once). Usage billed per second: cloud Android $0.01/min (large $0.02), iPhone and iPad simulators $0.03/min, iOS cloud builds $0.05/min; real Android custom; parked phones free
+- **Pricing:** $2 starter credit (200 Cloud Android minutes) + 15 free iOS simulator minutes, then $10/month ($10 of phone time) or $100/month ($100 of phone time and more phones at once). Usage billed per second: cloud Android $0.01/min (large $0.02), iPhone and iPad simulators $0.03/min, iOS cloud builds $0.05/min; real Android custom; parked phones free
 
 ---
 
