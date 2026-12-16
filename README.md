@@ -217,6 +217,24 @@ Open-source CLI for sandboxed dev environments and AI coding agents. Sessions ru
 - **License:** Apache 2.0
 - **Pricing:** Free and open source (v0.5.4 public beta); "Minimal for Teams" listed as coming soon
 
+---
+
+### [AgentBox](https://agent-box.sh)
+[Website](https://agent-box.sh) | [Docs](https://agent-box.sh/docs) | [GitHub](https://github.com/madarco/agentbox)
+
+Self-hostable CLI and macOS menu-bar app that runs Claude Code, Codex or any agent in parallel, each in an isolated box that works as you, with your skills, memories and subscription. Boxes run on your Mac (Docker or VMs), on your own servers, or in cloud sandboxes.
+
+- **Isolation:** Docker container or Linux VM (Apple Virtualization) on your Mac; Docker on your own server over SSH; cloud VMs via Hetzner, DigitalOcean, Daytona, Vercel Sandbox and E2B
+- **Key features:** Run agents in parallel with one git branch per box, per-box browser and VS Code/Cursor, persistent shells, git credentials kept on the host with pushes approved there, a hub that lists every box and approval. Works with Claude Code, Codex, OpenCode and Pi
+- **Cold start:** Sub-1s for new boxes started from a checkpoint
+- **Snapshots / Forking:** Yes (checkpoints: start new boxes from a warmed checkpoint)
+- **Stateful:** Yes, a box keeps its disk across stop/start; cloud boxes pause and resume
+- **GPU:** Not specified
+- **BYOC / Self-host:** Yes (runs on your Mac, your own servers, or your own Hetzner/DigitalOcean/Daytona/Vercel/E2B account)
+- **SDKs:** CLI (Node.js, `@madarco/agentbox`)
+- **License:** MIT
+- **Pricing:** Free and open source; cloud providers bill you directly
+
 ## Closed Source
 
 ### [Baponi](https://baponi.ai)
