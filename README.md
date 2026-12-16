@@ -573,6 +573,24 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 - **Pricing:** Prepaid credits, no subscription; billed per second at $0.0324 per vCPU-hour and $0.0108 per GiB-hour of RAM
 
 ---
+### [TestMu Embody](https://www.testmuai.com/embody/)
+[Website](https://www.testmuai.com/embody/) | [Docs](https://www.testmuai.com/support/docs/embody-overview/) | [GitHub](https://github.com/LambdaTest/embody)
+
+Agent sandbox over one hosted MCP server: AI agents lease real iPhones, Android phones, emulators, iOS Simulators, macOS VMs and Linux desktops by the minute.
+
+- **Isolation:** One machine per lease (macOS and Linux VMs, Android emulators, iOS Simulators, real phones from a shared pool); machines are wiped on release
+- **Key features:** Six machine types behind one hosted MCP server (Streamable HTTP, OAuth browser sign-in), agent tools for screen look/act, shell exec, file transfer, app install and control, device logs and screen recording, cloud Chrome on Mac or Linux for Playwright/Puppeteer over CDP, per-minute credit billing, setup for Claude Code, Cursor, VS Code, Codex and Claude Desktop, private devices and Macs plus SSO and audit logs (Enterprise)
+- **Cold start:** Not specified
+- **Max session:** 30 min (Free), 2h (Starter), 4h (Builder), 6h (Team), custom (Enterprise)
+- **Snapshots / Forking:** Yes
+- **Stateful:** Ephemeral
+- **GPU:** No
+- **BYOC / Self-host:** Yes (Enterprise)
+- **SDKs:** MCP server (no SDK); `npx @testmuai/embody` installs the MCP config and agent skills
+- **License:** Proprietary (docs and agent skills Apache 2.0)
+- **Pricing:** Billed per minute in credits (0.3/min Linux, 1.5/min emulator, simulator or macOS, 8/min real phones; 100 credits = $1). Free ($0, one-time credits, 1 parallel session, 30-min sessions, no card); Starter $9/mo, Builder $49/mo, Team $149/mo billed monthly ($7, $39, $119 a month billed annually); Enterprise custom, priced on committed volume.
+  
+---
 
 ## Contributing
 
