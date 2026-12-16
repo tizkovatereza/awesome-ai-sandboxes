@@ -574,6 +574,24 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [Heaven](https://heaven.dev)
+[Website](https://heaven.dev) | [Docs](https://heaven.dev/docs) | [GitHub](https://github.com/heavendotdev)
+
+Linux sandboxes for coding agents, billed per second while running.
+
+- **Isolation:** [One Linux VM per sandbox](https://heaven.dev/docs/security)
+- **Key features:** Guest root access, [job results by ID](https://heaven.dev/docs/jobs#reconnect), [web previews](https://heaven.dev/docs/previews), [project spending caps](https://heaven.dev/docs/spending), [file transfers](https://heaven.dev/docs/files)
+- **Cold start:** Not specified
+- **Max session:** [Varies by sandbox size](https://heaven.dev/docs/spending#limit-a-run)
+- **Snapshots / Forking:** Yes (snapshot + fork)
+- **Stateful:** Yes
+- **GPU:** Not specified
+- **BYOC / Self-host:** Not specified
+- **SDKs:** [TypeScript](https://heaven.dev/docs/sdks) (`@heavendotdev/sdk`), Python (`heaven-sdk`), Go (`github.com/heavendotdev/sdk-go`), Ruby (`heaven-sdk`), Java (`dev.heaven:heaven-sdk`)
+- **Pricing:** [From $0.0324 per running hour](https://heaven.dev/docs/spending#prices) for 4 vCPUs, 8 GiB RAM and 50 GiB disk
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
