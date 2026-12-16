@@ -217,6 +217,25 @@ Open-source CLI for sandboxed dev environments and AI coding agents. Sessions ru
 - **License:** Apache 2.0
 - **Pricing:** Free and open source (v0.5.4 public beta); "Minimal for Teams" listed as coming soon
 
+---
+
+### [BlinkVM](https://blinkvm.dev)
+[Website](https://blinkvm.dev) | [Docs](https://blinkvm.dev/docs/) | [GitHub](https://github.com/blink-new/blinkvm)
+
+Runs AI-agent sandboxes on fresh Linux microVMs, billed per second with no minimum. Each sandbox has its own kernel, disk and network.
+
+- **Isolation:** Firecracker microVM with its own kernel, disk and network
+- **Key features:** Pause and resume keeping memory, disk and running processes, fork into a new sandbox, custom templates built from a Dockerfile, ready-made coding-agent and dev-server templates, signed preview URLs for every port, scoped API tokens, MCP server (`@blinkdotnew/blinkvm-mcp`), regions us-east-2, us-west-2 and eu-central-1
+- **Cold start:** 481 ms p50, create call to first output
+- **Max session:** 24h (Free), 7 days (paid plans); paused time doesn't count
+- **Snapshots / Forking:** Yes (snapshot + fork)
+- **Stateful:** Yes
+- **GPU:** No
+- **BYOC / Self-host:** Self-host yes (the engine on one Linux x86-64 KVM host); no BYOC
+- **SDKs:** TypeScript (`@blinkdotnew/blinkvm`), Python (`blinkvm`), REST API
+- **License:** Engine AGPL-3.0; SDKs, CLI and MCP server Apache-2.0; the hosted service is proprietary
+- **Pricing:** One-time $10 starter credit (a card is required to start; no charge until used); prepaid, billed per second at $0.000006 per vCPU-second plus $0.000002 per GiB-second ($0.0576 an hour for 2 vCPU / 2 GiB); no compute billed while paused
+
 ## Closed Source
 
 ### [Baponi](https://baponi.ai)
