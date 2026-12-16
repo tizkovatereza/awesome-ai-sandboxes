@@ -574,6 +574,24 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [BlinkVM](https://blinkvm.dev)
+[Website](https://blinkvm.dev) | [Docs](https://blinkvm.dev/docs/)
+
+Runs AI-agent sandboxes on fresh Linux microVMs, billed per second with no minimum. Each sandbox has its own kernel, disk and network.
+
+- **Isolation:** Linux microVM with its own kernel, disk and network
+- **Key features:** Pause and resume keeping memory, disk and running processes, fork into a new sandbox, custom templates built from a Dockerfile, ready-made coding-agent and dev-server templates, signed preview URLs for every port, scoped API tokens, MCP server (`@blinkdotnew/blinkvm-mcp`), regions us-east-2, us-west-2 and eu-central-1
+- **Cold start:** 481 ms p50, create call to first output
+- **Max session:** 24h (Free), 7 days (paid plans); paused time doesn't count
+- **Snapshots / Forking:** Yes (snapshot + fork)
+- **Stateful:** Yes
+- **GPU:** No
+- **BYOC / Self-host:** No
+- **SDKs:** TypeScript (`@blinkdotnew/blinkvm`), Python (`blinkvm`), REST API
+- **Pricing:** Free plan with a one-time $10 credit; prepaid, billed per second at $0.000006 per vCPU-second plus $0.000002 per GiB-second ($0.0576 an hour for 2 vCPU / 2 GiB); no compute billed while paused
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
