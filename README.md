@@ -574,6 +574,24 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [Eased](https://eased.ai)
+[Website](https://eased.ai) | [Docs](https://eased.ai/docs/) | [GitHub](https://github.com/easedai/eased-mcp)
+
+Private Linux sandboxes for AI agents, each a full virtual machine with root inside, created and driven over an HTTP API.
+
+- **Isolation:** A full virtual machine per sandbox; sandboxes cannot reach each other or internal networks
+- **Key features:** 60 templates (coding agents, languages, browsers), browser templates with a live view a person can take over, private HTTPS address per port, sleep when idle and wake with programs where they were, save a sandbox as a template, MCP server
+- **Cold start:** Not specified
+- **Max session:** Unlimited (files kept until the sandbox is deleted)
+- **Snapshots / Forking:** Not specified
+- **Stateful:** Yes
+- **GPU:** No
+- **BYOC / Self-host:** No
+- **SDKs:** HTTP API, MCP server (`eased-mcp`)
+- **Pricing:** Free sign-up; no cost while a sandbox is idle
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
