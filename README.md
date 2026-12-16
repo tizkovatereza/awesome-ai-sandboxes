@@ -219,6 +219,22 @@ Open-source CLI for sandboxed dev environments and AI coding agents. Sessions ru
 
 ## Closed Source
 
+### [B3IQ](https://b3iq.org/platform/sandboxes)
+[Website](https://b3iq.org/platform/sandboxes) | [Docs](https://docs.b3iq.org/platform/sandboxes) | [GitHub](https://github.com/b3-fun/b3iq-skills)
+
+Managed isolated Linux microVM sandboxes for AI agents with built-in headless browsers, credential-injection Vault proxy, durable routines, and remote MCP access.
+
+- **Isolation:** Dedicated Linux microVM per sandbox with kernel-level isolation and configurable egress policies ([Sandboxes docs](https://docs.b3iq.org/platform/sandboxes))
+- **Key features:** Snapshot, pause, resume, and fork sandboxes, built-in [Vault](https://docs.b3iq.org/platform/vault) credential proxy that injects secrets on egress so API keys stay outside the sandbox, managed headless [Browsers](https://docs.b3iq.org/platform/browsers), media rendering, durable routines, remote Streamable HTTP [MCP server](https://docs.b3iq.org/sdks/mcp), and `SKILL.md` agent onboarding ([b3iq.org/skill.md](https://b3iq.org/skill.md))
+- **Stateful:** Yes, persistent filesystem with snapshots and session resume ([Sandboxes docs](https://docs.b3iq.org/platform/sandboxes))
+- **Long-running:** Yes, supports long-running tasks and scheduled durable routines ([Automations](https://b3iq.org/platform/automations))
+- **GPU:** Dedicated NVIDIA GPU machines and serverless inference available on the same platform ([B3IQ](https://b3iq.org))
+- **BYOC / Self-host:** No (managed cloud platform)
+- **SDKs:** TypeScript (`@b3iq/sdk`), Python (`b3iq`), CLI (`npm i -g b3iq`), REST API, and remote MCP (`https://api.b3iq.org/mcp`) ([TypeScript docs](https://docs.b3iq.org/sdks/typescript), [Python docs](https://docs.b3iq.org/sdks/python))
+- **Pricing:** Early preview; request early access at [b3iq.org/platform](https://b3iq.org/platform)
+
+---
+
 ### [Baponi](https://baponi.ai)
 [Website](https://baponi.ai) | [Docs](https://baponi.ai/docs) | [GitHub](https://github.com/baponi/baponi-sdk)
 
