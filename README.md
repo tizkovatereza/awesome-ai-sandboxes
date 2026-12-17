@@ -574,6 +574,24 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [Capsulate](https://capsulate.dev)
+[Website](https://capsulate.dev) | [Docs](https://docs.capsulate.dev) | [GitHub](https://github.com/capsulatedev/capsulate)
+
+Full KVM virtual machine sandboxes for AI agents, headless or with a Linux desktop a person can watch and take over.
+
+- **Isolation:** KVM virtual machine per sandbox
+- **Key features:** Linux desktop with computer use (screenshots, UI tree, click and type), checkpoint and rollback of the whole machine, share links to a live desktop, human takeover and hand back, suspend and resume with memory kept, session recording, MCP server, CLI
+- **Cold start:** Not specified
+- **Max session:** 60 minutes on Free, 24 hours on Pro
+- **Snapshots / Forking:** Yes (snapshot + fork)
+- **Stateful:** Yes
+- **GPU:** No
+- **BYOC / Self-host:** No
+- **SDKs:** TypeScript (`@capsulate/sdk`), CLI (`@capsulate/cli`), MCP server (`@capsulate/mcp`), REST API
+- **Pricing:** Free credits on sign-up, no card; usage based per hour by machine size; Pro plan $20 per month
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
