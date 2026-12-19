@@ -580,14 +580,14 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 Always-on Linux VM sandboxes for AI agents, each with its own kernel, a desktop a person can watch, SSH and public ports.
 
 - **Isolation:** QEMU/KVM virtual machines run by Incus, each with its own kernel, disk and network
-- **Key features:** Browser desktop a person can watch and take over, SSH, every web port public over HTTPS, no idle timeout, pause and resume with memory kept, fork into up to 5 copies, free 1 GB starter VM from one API call with no signup
-- **Cold start:** ~40 s for a new VM; seconds to resume a paused one
+- **Key features:** Browser desktop a person can watch and take over, SSH, every web port public over HTTPS, no idle timeout, pause and resume with memory kept, fork into up to 5 copies, internet on/off or allowlist per VM, E2B SDK compatibility, free 1 GB starter VM from one API call with no signup
+- **Cold start:** ~1.5 s for a new VM from the warm pool (up to ~1 min when none is waiting); under 1 s to resume a paused one in its first 2 hours, ~10 s after
 - **Max session:** Unlimited (no idle timeout)
-- **Snapshots / Forking:** Yes (fork only: copies with the same disk)
+- **Snapshots / Forking:** Yes (forks and disk snapshots)
 - **Stateful:** Yes
 - **GPU:** No
 - **BYOC / Self-host:** No
-- **SDKs:** REST API, CLI (`pc`), MCP server (`pc mcp`), Agent Skill (SKILL.md)
+- **SDKs:** REST API, CLI (`pc`), MCP server (`pc mcp`), Agent Skill (SKILL.md), and E2B-compatible SDKs (E2B's Python/JS SDKs and code interpreter by setting `E2B_DOMAIN`; [docs](https://pc.place/docs/e2b.md))
 - **Pricing:** Free 1 GB starter VM (30 min, no card); paid VMs billed by the minute, from $2/month (1 GB) to $55/month (32 GB), 8 GB $15/month
 
 ---
