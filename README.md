@@ -406,6 +406,7 @@ Fast, secure cloud sandboxes for AI agents to run code, browse the web, use desk
 - **BYOC / Self-host:** Not supported
 - **SDKs:** Python, JavaScript/TypeScript, CLI, and E2B-compatible SDKs
 - **Pricing:** Usage-based, billed per second by vCPU and memory; templates are currently free
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ---
 
