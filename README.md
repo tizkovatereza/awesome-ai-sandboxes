@@ -573,6 +573,25 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 - **Pricing:** Prepaid credits, no subscription; billed per second at $0.0324 per vCPU-hour and $0.0108 per GiB-hour of RAM
 
 ---
+### [kosa8](https://kosa8.com)
+[Website](https://kosa8.com) | [Docs](https://docs.kosa8.com) | [GitHub](https://github.com/kosa8ai)
+
+Sandboxes for AI agents, each a microVM with its own kernel, on kosa8 Cloud, on your own hosts, or on a Mac, Linux or Windows machine.
+
+- **Isolation:** microVM per sandbox, with its own kernel
+- **Key features:** Outbound allow-list enforced on the host, API keys added by a host-side egress broker (never inside the sandbox), human approval gates, hash-chained audit log with Ed25519 signatures, Docker-compatible CLI, MCP server (local, and remote at `api.kosa8.com/mcp`), fork into live copies (up to 1,000 per call on Cloud), checkpoint and rewind on local hosts
+- **Cold start:** 1.9 ms median create from the warm pool; 74 ms median snapshot restore (kosa8 benchmarks, 3 Nov 2026)
+- **Max session:** No fixed cap on a plan; an idle sandbox sleeps and nothing is lost, and waking it restores the processes that were running
+- **Snapshots / Forking:** Yes (snapshot + fork)
+- **Stateful:** Yes
+- **GPU:** No
+- **BYOC / Self-host:** Yes (own hosts managed from the Cloud dashboard, or local install)
+- **SDKs:** Python (`kosa8`), TypeScript (`@kosa8/sdk`), Go (`github.com/kosa8ai/kosa8-go`), Ruby (`kosa8`), Java; CLI and MCP server
+- **License:** Proprietary (the Claude Code plugin is MIT)
+- **Pricing:** No free tier. Try it with no account at kosa8.com/try; plans are Solo $1/month, Pro $49, Team $99 a person, Scale $199 a person, with usage above a plan billed per second and a spend cap on from the start
+
+---
+
 
 ## Contributing
 
