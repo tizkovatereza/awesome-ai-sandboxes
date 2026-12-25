@@ -440,18 +440,21 @@ Devbox infrastructure for building, benchmarking, and shipping AI coding agents 
 
 ---
 
-### [Sprites](https://sprites.dev) (by Fly.io)
-[Website](https://sprites.dev) | [Docs](https://docs.sprites.dev) | [API](https://sprites.dev/api)
+### [Sprites](https://fly.io/sprites) (by Fly.io)
+[Website](https://fly.io/sprites) | [Docs](https://docs.fly.io/sprites/) | [API](https://docs.fly.io/sprites/api)
 
-Persistent, hardware-isolated execution environments. A Sprite is a full Linux computer with stateful filesystem, unlimited checkpoints, and granular billing.
+Persistent Linux microVMs for agents. A Sprite keeps its filesystem between runs, sleeps when idle and wakes on the next request.
 
-- **Isolation:** Firecracker VMs with isolated networking
-- **Key features:** Persistent ext4 filesystem across runs, live checkpoints (~300ms, copy-on-write), dynamic resources (up to 8 CPUs / 16GB RAM), HTTP access with unique URLs per Sprite, L3 network egress policies, auto-activate on request
-- **Stateful:** Yes, filesystem persists between runs, full environment checkpointed
+- **Isolation:** Firecracker microVMs
+- **Key features:** Persistent filesystem, checkpoints and restore, forking from a checkpoint, custom container images, up to 16 vCPUs / 32 GB per Sprite, per-service URLs, per-Sprite egress policies, scheduled automations
+- **Cold start:** Not specified
+- **Max session:** Unlimited (sleeps when idle; auto-sleep can be turned off)
+- **Snapshots / Forking:** Yes (snapshot + fork)
+- **Stateful:** Yes
 - **GPU:** No
 - **BYOC / Self-host:** No
-- **SDKs:** JavaScript, Go, CLI, REST API
-- **Pricing:** Pay for actual usage: $0.07/CPU-hour, $0.04375/GB-hour memory, $30 trial credits
+- **SDKs:** JavaScript (`@fly/sprites`), Python (`sprites-py`), Go (`sprites-go`), Elixir (`sprites`), CLI, REST API
+- **Pricing:** Per-second usage: $0.0385/CPU-hour, $0.021875/GB-hour memory
 
 ---
 
