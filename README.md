@@ -545,17 +545,18 @@ Disposable, hardware-isolated Linux VMs for AI coding agents, with warm-start se
 ### [Runtime](https://withruntime.com)
 [Website](https://withruntime.com) | [Docs](https://withruntime.com/docs) | [GitHub](https://github.com/withruntime/runtime)
 
-Linux sandboxes for AI agents, each a Firecracker microVM with its own kernel, created from an SDK call, a CLI or an MCP server.
+Linux sandboxes for AI agents, each a microVM with its own kernel, memory and disk, created from an SDK, a CLI or an MCP server.
 
-- **Isolation:** Firecracker microVM
+- **Isolation:** microVM (own kernel)
 - **Key features:** Pause and wake keeping memory and processes, snapshots and forks, egress proxy with allow and deny lists, secrets injected per host, private preview URLs, volumes with daily backups, MCP server, E2B SDK compatibility
-- **Cold start:** 243 ms median to running
+- **Cold start:** 664 ms median, create to first answer (276 ms median wake from pause)
 - **Max session:** Unlimited (lease extended, or `persistent: true`)
 - **Snapshots / Forking:** Yes (snapshot + fork)
 - **Stateful:** Yes (with volumes)
 - **GPU:** No
 - **BYOC / Self-host:** No
 - **SDKs:** TypeScript (`withruntime`), Python (`withruntime`), Go, Java, Ruby
+- **Pricing:** Usage billed per second: $0.03 per active vCPU-hour, $0.008 per GB-hour of memory; Pro plan $25/mo with $25 of usage included; adding a card starts a 7-day trial with $5 of usage
 
 ---
 
