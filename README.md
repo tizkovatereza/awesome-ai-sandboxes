@@ -578,6 +578,24 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [B3IQ](https://b3iq.org/platform/sandboxes)
+[Website](https://b3iq.org/platform/sandboxes) | [Docs](https://docs.b3iq.org/platform/sandboxes) | [GitHub](https://github.com/b3-fun/b3iq-skills)
+
+Firecracker microVM sandboxes for AI agents. Each has its own kernel and disk, and can be paused, saved and copied while it runs.
+
+- **Isolation:** Firecracker microVMs
+- **Key features:** Copies of a running sandbox, pause and resume, snapshots, network rules per sandbox, up to eight ports with their own URLs, a vault that adds secrets to outgoing requests outside the sandbox, remote MCP server
+- **Cold start:** ~50ms
+- **Max session:** 1h per timeout (can be extended)
+- **Snapshots / Forking:** Yes (snapshot + fork)
+- **Stateful:** Yes (with snapshots)
+- **GPU:** No
+- **BYOC / Self-host:** No
+- **SDKs:** TypeScript (`@b3iq/sdk`), Python (`b3iq`), CLI (`b3iq`), REST API
+- **Pricing:** $2 credit without a card, then usage-based: $0.07/vCPU-hour used, $0.03/GiB-hour memory
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
