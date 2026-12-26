@@ -578,6 +578,24 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [Uno](https://uno.place/sandboxes/)
+[Website](https://uno.place/sandboxes/) | [Docs](https://console.uno.place/docs) | [GitHub](https://github.com/bladerz01/uno-mcp)
+
+Cloud Firecracker microVMs for AI agents. Combines ephemeral Instant VMs and persistent sleep-when-idle Linux computers with a Remote MCP server.
+
+- **Isolation:** Firecracker microVM (own kernel)
+- **Key features:** Instant VMs (~2 s boot), keyless air-gapped guest sandbox API (`egress_policy: "deny"`), persistent sleep with memory preserved and wake on request, Remote MCP server (OAuth 2.1, opt-in write scopes, Access Log), Americas clean US exit IP via Netherlands server, static Sites and serverless Sparks
+- **Cold start:** ~2 s (Instant VMs)
+- **Max session:** 30 min (keyless guest sandbox); Persistent VMs run within plan cloud-hour pool
+- **Snapshots / Forking:** Not specified
+- **Stateful:** Yes
+- **GPU:** Not specified
+- **BYOC / Self-host:** No
+- **SDKs:** REST API (`console.uno.place/api/v1`), OpenAPI spec (`openapi.yaml`), Remote MCP (`bladerz01/uno-mcp`)
+- **Pricing:** Free tier: 50 cloud hours/month (Instant VMs, no card); paid plans from $5/month ($10 Americas, + VAT) with 750–36,000 cloud hours/month; $0.012 per extra cloud hour (opt-in PAYG)
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
