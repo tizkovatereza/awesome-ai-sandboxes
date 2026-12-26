@@ -217,6 +217,25 @@ Open-source CLI for sandboxed dev environments and AI coding agents. Sessions ru
 - **License:** Apache 2.0
 - **Pricing:** Free and open source (v0.5.4 public beta); "Minimal for Teams" listed as coming soon
 
+---
+
+### [BoxLite](https://boxlite.ai)
+[Website](https://boxlite.ai) | [Docs](https://github.com/boxlite-ai/boxlite/tree/main/docs) | [GitHub](https://github.com/boxlite-ai/boxlite)
+
+Embeddable microVM sandbox runtime for AI agents. Each box runs an OCI image in its own lightweight VM, locally or on BoxLite Cloud.
+
+- **Isolation:** Hardware-virtualized microVMs (KVM on Linux, Hypervisor.framework on macOS), plus seccomp / sandbox-exec on the host process
+- **Key features:** Any OCI image, async exec with streamed output and PTY, egress allow-list, secret injection, volume mounts (ro/rw), port forwarding, box clone and export/import, REST API
+- **Cold start:** Not specified
+- **Max session:** Not specified
+- **Snapshots / Forking:** Not specified
+- **Stateful:** Yes — boxes persist across stop/restart on a per-box QCOW2 copy-on-write disk
+- **GPU:** Not specified
+- **BYOC / Self-host:** Yes
+- **SDKs:** Python (`boxlite`), Node.js (`@boxlite-ai/boxlite`), Rust (`boxlite`), Go, C, plus CLI (`boxlite-cli`)
+- **License:** Apache 2.0
+- **Pricing:** Open-source runtime is free; BoxLite Cloud is usage-based with plans from $10/month
+
 ## Closed Source
 
 ### [Baponi](https://baponi.ai)
