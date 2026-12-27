@@ -578,6 +578,24 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [Phron](https://phron.net)
+[Website](https://phron.net) | [Docs](https://phron.net/docs/sandboxes/)
+
+Linux sandboxes for AI agents in two classes: gVisor-isolated sandboxes and VM sandboxes with their own kernel, Docker and a desktop.
+
+- **Isolation:** gVisor (sandboxes); virtual machine with its own Linux kernel (VM sandboxes)
+- **Key features:** pause and resume with memory and files kept, fork, E2B library support, Docker and systemd in VM sandboxes, desktop with computer use in VM sandboxes, preview URLs, SSH, egress policy
+- **Cold start:** Not specified
+- **Max session:** Optional maximum lifetime, up to 365 days
+- **Snapshots / Forking:** Yes (fork)
+- **Stateful:** Yes
+- **GPU:** No
+- **BYOC / Self-host:** Not specified
+- **SDKs:** E2B Python and JavaScript libraries (`e2b`), Go client library, CLI, Terraform
+- **Pricing:** Usage-based, billed by the second. Sandboxes from $0.0029/hour (1 vCPU, 2 GiB) plus disk at $0.000096 per GiB-hour (4 GiB minimum); VM sandboxes from $0.0055/hour (1 vCPU, 2 GiB and a 10 GiB disk)
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
