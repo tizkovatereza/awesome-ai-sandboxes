@@ -578,6 +578,25 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [Cubicle](https://cubicle.sh)
+[Website](https://cubicle.sh) | [Docs](https://cubicle.sh/docs)
+
+Cloud sandboxes for AI agents. Each one is a full Linux virtual machine with its own kernel, persistent disk and desktop.
+
+- **Isolation:** KVM virtual machine (own kernel)
+- **Key features:** Pause that keeps memory, automatic wake on requests, forks of running machines, memory snapshots, 1080p virtual desktop, SSH, HTTPS preview URLs, Docker and nested KVM
+- **Cold start:** Not specified
+- **Max session:** Unlimited
+- **Snapshots / Forking:** Yes (snapshot + fork)
+- **Stateful:** Yes
+- **GPU:** Not specified
+- **BYOC / Self-host:** Not specified
+- **SDKs:** TypeScript (`@cubicle-hq/sdk`), CLI, HTTP API
+- **License:** Proprietary
+- **Pricing:** Pay as you go with no monthly minimum, billed per second from $0.012/hour (2 vCPU, 4 GB); $0 while paused; plans from $50/month
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
