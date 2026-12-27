@@ -578,6 +578,24 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [GPYou](https://gpyou.ai/computers)
+[Website](https://gpyou.ai) | [Docs](https://gpyou.ai/mcp)
+
+Hosted Linux desktop sandbox where an agent uses a browser and terminal over MCP. A person can watch or take control mid-session.
+
+- **Isolation:** Separate Linux desktop per computer, accessed with a scoped sandbox key
+- **Key features:** Browser, terminal, screenshots, mouse and keyboard input, live view, human takeover, pause and resume
+- **Cold start:** Not specified
+- **Max session:** 24h of continuous running before automatic pause
+- **Snapshots / Forking:** Not specified
+- **Stateful:** Yes (files retained for 7 days while paused)
+- **GPU:** Not specified
+- **BYOC / Self-host:** Not specified
+- **SDKs:** HTTP MCP (`desktop` tool), language SDKs not specified
+- **Pricing:** Prepaid running time. Paused computers cost $0/hour.
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
