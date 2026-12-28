@@ -578,6 +578,24 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [House](https://house.dev)
+[Website](https://house.dev) | [Docs](https://docs.house.dev)
+
+Cloud computers for AI agents. Each house is a full Linux virtual machine with a desktop.
+
+- **Isolation:** Virtual machine with its own kernel
+- **Key features:** Desktop, snapshots and forks, shared ports, Codex, OpenCode, Docker, Node, Python and Go preinstalled
+- **Max session:** Up to 30 days with a timer, or no automatic stop
+- **Snapshots / Forking:** Yes (snapshot + fork)
+- **Stateful:** Yes
+- **GPU:** No
+- **BYOC / Self-host:** No
+- **SDKs:** CLI, HTTP API and MCP server
+- **License:** Proprietary
+- **Pricing:** From $0.018/hour (2 vCPU, 4 GiB) to $0.20/hour (16 vCPU, 32 GiB), billed by the second, free while stopped; plans from $20/mo; 2 free hours for new accounts
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
