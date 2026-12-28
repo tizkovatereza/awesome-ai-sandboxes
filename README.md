@@ -217,6 +217,27 @@ Open-source CLI for sandboxed dev environments and AI coding agents. Sessions ru
 - **License:** Apache 2.0
 - **Pricing:** Free and open source (v0.5.4 public beta); "Minimal for Teams" listed as coming soon
 
+---
+
+### [CNCF wasmCloud](https://wasmcloud.com)
+[Website](https://wasmcloud.com) | [Docs](https://wasmcloud.com/docs) | [GitHub](https://github.com/wasmCloud/wasmCloud)
+
+CNCF Incubating multi-tenant sandbox that runs functions, services and agents as deny-by-default WebAssembly components, locally or on Kubernetes.
+
+- **Isolation:** WebAssembly components (Wasmtime)
+- **Key features:** Host interfaces granted per component, outbound HTTP allowlist per component, host directory allowlist, per-workload connection quotas, Kubernetes operator and custom resources, `wash` CLI for local development, embeddable Rust runtime (`wash-runtime`)
+- **Cold start:** Milliseconds
+- **Max session:** Not specified
+- **Snapshots / Forking:** Not specified
+- **Stateful:** Yes (with volumes)
+- **GPU:** Not specified
+- **BYOC / Self-host:** Yes
+- **SDKs:** Rust, Go, TypeScript, CLI (`wash`)
+- **License:** Apache 2.0
+- **Pricing:** Free and open source
+
+---
+
 ## Closed Source
 
 ### [Baponi](https://baponi.ai)
