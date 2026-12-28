@@ -578,6 +578,24 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [Sandcovery](https://www.sandcovery.com/sandbox-router)
+[Website](https://www.sandcovery.com/sandbox-router) | [Docs](https://www.sandcovery.com/docs)
+
+Sandcovery is a sandbox router that starts ephemeral sandboxes across providers through one API.
+
+- **Isolation:** Depends on the provider, e.g. a VM on Amazon EC2 or a Firecracker microVM on Cloudflare Containers
+- **Key features:** Routing by price, start time or uptime, optional fallback on capacity errors, provider keys, snapshots on supported providers, preview URLs, MCP server
+- **Cold start:** Not specified
+- **Max session:** Up to 24h initial TTL; auto-extend can run longer if the provider, API key and available funds allow
+- **Snapshots / Forking:** Yes (snapshot only)
+- **Stateful:** Ephemeral
+- **GPU:** Yes
+- **BYOC / Self-host:** Yes
+- **SDKs:** TypeScript (`@sandcovery/sdk`), Python (`sandcovery`), CLI (`sandcovery`)
+- **Pricing:** Free plan with 50 vCPU hours a month; prepaid credits or your own provider keys at 0% markup; Pro $49 a month per person
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
