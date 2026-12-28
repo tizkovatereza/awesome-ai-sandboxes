@@ -578,6 +578,24 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [Dory](https://dory.run)
+[Website](https://dory.run) | [Docs](https://dory.run/docs/)
+
+Persistent Linux computers for AI agents. Each sandbox is a full Debian 13 virtual machine with root, Docker and a Chromium desktop.
+
+- **Isolation:** Full virtual machine
+- **Key features:** Pause and resume keeping memory and processes, Docker and Compose, desktop control for computer-use agents, Playwright over CDP, SSH, private HTTPS preview URLs, private images, hosted MCP server
+- **Cold start:** Not specified
+- **Max session:** Unlimited with the timer off (from Tier 1); on-demand computers pause after 1 hour by default
+- **Snapshots / Forking:** Yes (snapshot only)
+- **Stateful:** Yes
+- **GPU:** No
+- **BYOC / Self-host:** No
+- **SDKs:** Python (`dory-run`), TypeScript (`dory-run`), CLI (`cec`)
+- **Pricing:** No free plan; $3 trial credit once after email verification; prepaid, billed per second from $0.018 per hour (2 shared vCPU, 4 GB) with a $9.00 monthly cap. Sign-up is not open in the EU or UK
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
