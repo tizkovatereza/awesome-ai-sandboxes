@@ -597,6 +597,25 @@ Desktop app that runs AI agents and MCP servers in separate WebAssembly sandboxe
 
 ---
 
+### [Cosmonic Control](https://cosmonic.com/control/)
+[Website](https://cosmonic.com/control/) | [Docs](https://cosmonic.com/docs/architecture/) | [GitHub](https://github.com/cosmonic)
+
+Kubernetes-native WebAssembly platform that runs agents, tools and MCP servers in separate sandboxes on any cluster.
+
+- **Isolation:** WebAssembly components on CNCF wasmCloud (built on Wasmtime)
+- **Key features:** Kubernetes custom resources and operator, credential brokering by host plugins, workload identity, egress denied by default, Kyverno and ValidatingAdmissionPolicy sets, built-in ingress, high availability, agent support (experimental)
+- **Cold start:** ~0.2 ms per component instance inside a running host (self-measured)
+- **Max session:** Not specified
+- **Snapshots / Forking:** Not specified
+- **Stateful:** Not specified
+- **GPU:** Yes (NVIDIA, experimental)
+- **BYOC / Self-host:** Yes
+- **SDKs:** Cosmonic Agent SDK, Rust
+- **License:** Proprietary (wasmCloud runtime is Apache 2.0)
+- **Pricing:** Free tier; Enterprise pricing on request
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
