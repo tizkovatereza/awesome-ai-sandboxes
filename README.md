@@ -217,6 +217,26 @@ Open-source CLI for sandboxed dev environments and AI coding agents. Sessions ru
 - **License:** Apache 2.0
 - **Pricing:** Free and open source (v0.5.4 public beta); "Minimal for Teams" listed as coming soon
 
+### [Canter](https://canter.dev/sandboxes/computers)
+
+[Website](https://canter.dev) | [Docs](https://canter.dev/llms.txt) | [GitHub](https://github.com/canter0/canter)
+
+Linux sandboxes for coding agents with command execution, files, and saved environments.
+
+- **Isolation:** Isolated Linux VM
+- **Key features:** Remote command execution, file browser, job logs, sleep and wake, saved templates
+- **Cold start:** Not specified
+- **Max session:** Not specified
+- **Snapshots / Forking:** Yes (saved environment templates can create another sandbox)
+- **Stateful:** Yes (saved environments can be restored on wake)
+- **GPU:** Not specified
+- **BYOC / Self-host:** Not specified for the hosted sandbox product
+- **SDKs:** CLI and MCP for agent access, Go client for the control plane
+- **License:** AGPL-3.0-only (public control-plane repository)
+- **Pricing:** Pay as you go. Estimated $6.94–$8.33 compute for 500 awake hours at 2 vCPU / 4 GiB, before storage, transfer and taxes. Check the workspace tariff.
+
+---
+
 ## Closed Source
 
 ### [Baponi](https://baponi.ai)
