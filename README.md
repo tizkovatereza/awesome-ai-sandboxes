@@ -217,6 +217,27 @@ Open-source CLI for sandboxed dev environments and AI coding agents. Sessions ru
 - **License:** Apache 2.0
 - **Pricing:** Free and open source (v0.5.4 public beta); "Minimal for Teams" listed as coming soon
 
+---
+
+### [PillDrops](https://pilldrops.com)
+[Website](https://pilldrops.com) | [Docs](https://pilldrops.com/docs) | [GitHub](https://github.com/pilldrops-oss/pilldrops)
+
+Open-source sandbox platform for AI agents: each run gets an isolated Linux machine, a microVM on KVM nodes or a container on Docker nodes.
+
+- **Isolation:** microVM with its own kernel on KVM nodes (the hosted service runs one dedicated microVM per sandbox); isolated container on self-hosted Docker nodes
+- **Key features:** Pause and resume that keep memory and running processes (120 ms p50 resume), fork a running sandbox with its processes, named checkpoints with in-place rollback, HTTPS preview URL for every port, private networks and per-sandbox outbound allow/deny rules, Linux desktop over noVNC and Chromium with a CDP endpoint for computer use, Android 14 emulator template with adb and Appium, hosted OAuth MCP server (89 tools on Cloud, 47 in open source)
+- **Cold start:** 110 ms microVM boot (production fleet, July 2026); about 1 s from create call to a booted template
+- **Max session:** 24h (4h on Free); a paused sandbox bills storage only and resumes later
+- **Snapshots / Forking:** Yes (snapshot + fork)
+- **Stateful:** Yes (with volumes)
+- **GPU:** Not specified
+- **BYOC / Self-host:** Yes
+- **SDKs:** Python (`pilldrops`), TypeScript (`@pilldrops/sdk`), CLI (`@pilldrops/cli`, also a stdio MCP server), REST API with an OpenAPI spec
+- **License:** Apache 2.0
+- **Pricing:** 7-day free trial with $5 of usage, no card; then per second at $0.000014 per vCPU-second and $0.0000045 per GB-second of RAM, plus $0.15 per GB-month of storage; Personal ($3/mo) and Pro ($12/mo) add a persistent workstation; self-hosting is free
+
+---
+
 ## Closed Source
 
 ### [Baponi](https://baponi.ai)
