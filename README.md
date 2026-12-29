@@ -268,6 +268,19 @@ Simple and affordable full VM sandbox for agents.
 
 ---
 
+### [ChronoVM](https://chronovm.com)
+[Website](https://chronovm.com) | [Docs](https://chronovm.com/docs/agent-swarms) | [GitHub](https://github.com/apenugon/chronovm)
+
+Live Linux 6.12 KVM microVMs built for parallel coding agent swarms with sub-3 ms full-state RAM+disk forks, 50 ms 3-way Merkle merges, live zero-reboot CPU/RAM scaling, and `$0/hr` idle freeze.
+
+- **Isolation:** Hardware KVM microVMs with unprivileged `user_ns` + `mount_ns` + `pid_ns` + Seccomp:2 jails, Split-TCB standard-Rust (`rustc 1.95.0`) edge with PostgreSQL 16 `FORCE RLS` across 26 tables, plus `<0.5 ms` Tier-0 Wasm (`wasmi`) capability isolates
+- **Key features:** ~1.54 ms (1 vCPU) / ~2.75 ms (4 vCPU / 8 GiB) live SMP RAM+disk forks with 95% shared Merkle RAM, 50 ms 3-way Merkle filesystem merge (`ChronoFS`), live zero-reboot vCPU (`1-8`) and `virtio-balloon` RAM (`256 MiB-16 GiB`) scaling, ChronoGate `$0/hr` HITL freeze with signed SHA-256 receipts, per-worker `cvm_wrk_*` LLM spend-cap proxy tokens, remote Streamable HTTP MCP server (`https://chronovm.com/mcp`), and Open-Proof verification artifacts ([proofs](https://chronovm.com/docs/proofs))
+- **Stateful:** Yes — live RAM + ChronoFS disk checkpoints and instant forks
+- **Long-running:** Yes — `$0/hr` Merkle sleep/freeze with ~2 ms wake
+- **GPU:** Yes — RTX PRO 6000 Blackwell GPU hot-teleport (Pro and Scale plans)
+- **BYOC / Self-host:** Enterprise dedicated single-tenant worker nodes and BYOC / dedicated Postgres
+- **SDKs:** Python (`chronovm`), TypeScript (`@chronovm/sdk`), Remote MCP (`https://chronovm.com/mcp`), REST/OpenAPI 3.1
+
 ### [Cloudflare Sandboxes](https://developers.cloudflare.com/sandbox/)
 [Docs](https://developers.cloudflare.com/sandbox/) | [GitHub](https://github.com/cloudflare/sandbox-sdk) | [Blog](https://blog.cloudflare.com/sandbox-ga/)
 
