@@ -16,6 +16,7 @@ All information sourced exclusively from official docs and landing pages. PRs we
 - [Agent Arena - Sandboxes](https://2027.dev/arena/sandboxes) - AI agent evaluation of sandbox providers. An autonomous coding agent (Claude Opus 4.6) discovers docs, installs packages, writes code, and verifies results. Ranked by time, cost, errors, and interruptions.
 - [Tensorlake SQLite Benchmark](https://github.com/tensorlakeai/sandbox-sqlite-bench) - SQLite insert benchmarks (100k rows) across Tensorlake, Vercel, E2B, Daytona, and Modal comparing filesystem I/O performance.
 - [microsandbox sandbox-bench](https://github.com/superradcompany/sandbox-bench) - Cold-start boot-time and guest-visible filesystem benchmarks across microsandbox, libkrun, Docker, Firecracker, and Cloud Hypervisor.
+- [Agent Sandbox Benchmarks](https://agentsandboxbenchmarks.com) - Cost, speed, and reliability benchmarks across 30 AI agent sandbox providers, measured by cost per completed agent task and startup time. [Open-source harness on GitHub.](https://github.com/Dedicat-Cloud/yet-another-ai-sandbox-benchmark)
 
 ---
 
