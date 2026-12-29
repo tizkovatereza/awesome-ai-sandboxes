@@ -217,6 +217,27 @@ Open-source CLI for sandboxed dev environments and AI coding agents. Sessions ru
 - **License:** Apache 2.0
 - **Pricing:** Free and open source (v0.5.4 public beta); "Minimal for Teams" listed as coming soon
 
+---
+
+### [LibreSBX](https://github.com/lirazsiri/libresbx)
+[Docs](https://github.com/lirazsiri/libresbx#quick-start) | [GitHub](https://github.com/lirazsiri/libresbx)
+
+Local sandbox for running coding agents in a Linux microVM on Linux, Apple silicon Macs and x64 Windows.
+
+- **Isolation:** [Microsandbox microVM](https://github.com/lirazsiri/libresbx#install)
+- **Key features:** [Private Git copies](https://github.com/lirazsiri/libresbx#choose-how-the-guest-accesses-your-files), [branch synchronization](https://github.com/lirazsiri/libresbx#git-synchronization), [guest Docker](https://github.com/lirazsiri/libresbx#use-docker-in-the-guest), [port forwarding](https://github.com/lirazsiri/libresbx#publish-a-guest-port), [host-side credential proxy](https://github.com/lirazsiri/libresbx/blob/main/docs/credential-isolation.md)
+- **Cold start:** Not specified
+- **Max session:** Not specified
+- **Snapshots / Forking:** Not specified
+- **Stateful:** [Yes](https://github.com/lirazsiri/libresbx#reuse-and-inspect-sandboxes)
+- **GPU:** Not specified
+- **BYOC / Self-host:** [Yes](https://github.com/lirazsiri/libresbx/blob/main/docs/installation.md)
+- **SDKs:** [CLI (`sbx`)](https://github.com/lirazsiri/libresbx#command-reference)
+- **License:** [GPL-3.0-or-later](https://github.com/lirazsiri/libresbx/blob/main/pyproject.toml)
+- **Pricing:** Free and open source
+
+---
+
 ## Closed Source
 
 ### [Baponi](https://baponi.ai)
