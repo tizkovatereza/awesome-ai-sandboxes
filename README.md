@@ -217,6 +217,27 @@ Open-source CLI for sandboxed dev environments and AI coding agents. Sessions ru
 - **License:** Apache 2.0
 - **Pricing:** Free and open source (v0.5.4 public beta); "Minimal for Teams" listed as coming soon
 
+---
+
+### [PandaStack](https://www.pandastack.ai)
+[Website](https://www.pandastack.ai) | [Docs](https://docs.pandastack.ai) | [GitHub](https://github.com/pandastack-io/pandastack-ai)
+
+Open-source sandbox platform that runs AI-generated code in Firecracker microVMs, restoring a baked snapshot on every create. Hosted or self-hosted.
+
+- **Isolation:** Firecracker microVMs
+- **Key features:** Snapshot restore on every create with no warm pool, snapshot and fork trees, hibernate and wake, named persistent volumes, guest memory paged on demand from object storage (UFFD), per-sandbox network namespace with egress controls, managed PostgreSQL 16 in its own microVM
+- **Cold start:** Sub-second (baked snapshot restore)
+- **Max session:** Not specified
+- **Snapshots / Forking:** Yes (snapshot + fork)
+- **Stateful:** Yes (with volumes)
+- **GPU:** No
+- **BYOC / Self-host:** Yes
+- **SDKs:** Python (`pandastack`), TypeScript (`@pandastack/sdk`)
+- **License:** Apache 2.0
+- **Pricing:** Free plan with $5.40 of usage credit a month (one card verified, not charged); usage-based per second at $0.054 per vCPU-hour and $0.0162 per GiB-hour; Pro $20/month
+
+---
+
 ## Closed Source
 
 ### [Baponi](https://baponi.ai)
