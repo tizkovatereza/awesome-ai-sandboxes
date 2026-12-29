@@ -217,6 +217,27 @@ Open-source CLI for sandboxed dev environments and AI coding agents. Sessions ru
 - **License:** Apache 2.0
 - **Pricing:** Free and open source (v0.5.4 public beta); "Minimal for Teams" listed as coming soon
 
+---
+
+### [redu.cloud Sandboxes](https://redu.cloud/sandboxes)
+[Website](https://redu.cloud/sandboxes) | [Docs](https://docs.redu.cloud/Services/sandboxes) | [GitHub](https://github.com/redu-cloud/sandredu)
+
+Sandboxes for AI agents, each a microVM with its own Linux kernel, root and SSH. The open-source engine, sandredu, runs them as an OpenStack service.
+
+- **Isolation:** microVMs (Firecracker in production; sandredu also supports Cloud Hypervisor and QEMU)
+- **Key features:** 2 ms resume, Docker and desktop-with-browser templates, SSH and a root terminal, secrets bound to hosts (the sandbox sees a placeholder), outbound rules with connection and audit logs, private networks with the account's VMs and databases, public HTTPS names for ports
+- **Cold start:** 28 ms median, create call to first command, from a ready sandbox (100 runs, client on redu's network)
+- **Max session:** No limit on an account with a card; one hour by default, extendable
+- **Snapshots / Forking:** Yes (snapshot + fork)
+- **Stateful:** Yes
+- **GPU:** No
+- **BYOC / Self-host:** Yes (sandredu on your own OpenStack cloud)
+- **SDKs:** TypeScript (`@redu-cloud/sandbox-sdk`), Python (`redu-sandbox-sdk`), Go (`github.com/redu-cloud/redu-sandbox-sdk-go`), Rust (`redu-sandbox-sdk`), Ruby (`redu-sandbox-sdk`), PHP (`redu-cloud/sandbox-sdk`), Java (`cloud.redu:redu-sandbox-sdk`), .NET (`Redu.Sandbox.Sdk`); also a REST API and an MCP server
+- **License:** Apache 2.0 (sandredu and the SDKs)
+- **Pricing:** One free sandbox at a time on an account with a card (1 vCPU, 1 GB, 50 hours a calendar month); then GBP 0.018 per busy vCPU-hour and GBP 0.0055 per GB-hour while it runs, storage only while paused
+
+---
+
 ## Closed Source
 
 ### [Baponi](https://baponi.ai)
