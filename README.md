@@ -217,6 +217,8 @@ Open-source CLI for sandboxed dev environments and AI coding agents. Sessions ru
 - **License:** Apache 2.0
 - **Pricing:** Free and open source (v0.5.4 public beta); "Minimal for Teams" listed as coming soon
 
+---
+
 ### [Kuasar Sandbox](https://github.com/kuasar-sandbox/kuasar-sandbox)
 [Docs](https://github.com/kuasar-sandbox/kuasar-sandbox/blob/release-v0.4.0/docs/quickstart.md) | [GitHub](https://github.com/kuasar-sandbox/kuasar-sandbox)
 
@@ -224,13 +226,13 @@ Open-source, self-hosted MicroVM sandbox platform for stateful AI agents, with a
 
 - **Isolation:** Cloud Hypervisor microVMs on KVM
 - **Key features:** Snapshot-backed templates, on-demand image and snapshot loading, memory and filesystem pause/resume, startup from a remote checkpoint, E2B-compatible API, single-node and multi-node deployment
-- **Snapshots / Forking:** Yes (snapshots)
+- **Snapshots / Forking:** Yes (snapshot only)
 - **Stateful:** Yes
 - **GPU:** Not specified
-- **BYOC / Self-host:** Yes (self-hosted)
-- **SDKs:** Python (`e2b==2.25.1` documented)
+- **BYOC / Self-host:** Yes
+- **SDKs:** Python (`e2b`, documented pin `2.25.1`)
 - **License:** Apache 2.0
-- **Pricing:** Free (open source; self-hosted)
+- **Pricing:** Free (open source)
 
 ---
 
