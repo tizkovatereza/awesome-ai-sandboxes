@@ -578,6 +578,24 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [AgentSpaces](https://agent-spaces.eu)
+[Website](https://agent-spaces.eu) | [Docs](https://docs.agent-spaces.eu)
+
+Firecracker microVM machines in the EU for coding agents, one machine per agent, that sleep when idle and wake on demand.
+
+- **Isolation:** Firecracker microVM
+- **Key features:** Machines sleep when idle and keep their disk, disk checkpoints, forks of a machine, agents run Claude Code, Codex, Mistral Vibe or Gemini on your own subscription, credentials swapped in by a proxy so agents never see their values, apps behind a sign-in web portal, Git service per organization, MCP server for managing a space
+- **Cold start:** Not specified
+- **Max session:** Unlimited (machines sleep when idle and keep their disk)
+- **Snapshots / Forking:** Yes (snapshot + fork)
+- **Stateful:** Yes
+- **GPU:** Not specified
+- **BYOC / Self-host:** Not specified
+- **SDKs:** CLI (`space`), MCP server
+- **Pricing:** From €50 a month; €450 a month for a department
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
