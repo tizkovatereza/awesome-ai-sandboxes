@@ -578,6 +578,24 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [Phron](https://phron.net)
+[Website](https://phron.net) | [Docs](https://phron.net/docs/sandboxes/)
+
+Linux sandboxes for AI agents in three types: Standard Sandbox (an isolated environment for running code), Standard Devbox (a full Linux machine with its own kernel, Docker, systemd and a desktop) and Performance Devbox (the same Devbox on faster processors, with more sizes, in Germany).
+
+- **Isolation:** code in a Standard Sandbox never runs straight on the host machine's kernel; a Devbox has a Linux kernel of its own
+- **Key features:** pause and resume with memory and files kept, fork, E2B library support, Docker and systemd in Devboxes, desktop with computer use in Devboxes, preview URLs, SSH, egress policy
+- **Cold start:** Not specified
+- **Max session:** Optional maximum lifetime, up to 365 days
+- **Snapshots / Forking:** Yes (fork)
+- **Stateful:** Yes
+- **GPU:** No
+- **BYOC / Self-host:** Not specified
+- **SDKs:** E2B Python and JavaScript libraries (`e2b`), Go client library, CLI, Terraform
+- **Pricing:** Usage-based, billed by the second. Standard Sandbox from $0.0029/hour (1 vCPU, 2 GiB) plus disk at $0.000096 per GiB-hour (4 GiB minimum); Standard Devbox from $0.0055/hour and Performance Devbox from $0.0076/hour (1 vCPU, 2 GiB and a 10 GiB disk)
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
