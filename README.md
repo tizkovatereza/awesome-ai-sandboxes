@@ -217,6 +217,27 @@ Open-source CLI for sandboxed dev environments and AI coding agents. Sessions ru
 - **License:** Apache 2.0
 - **Pricing:** Free and open source (v0.5.4 public beta); "Minimal for Teams" listed as coming soon
 
+---
+
+### [CNCF wasmCloud](https://wasmcloud.com)
+[Website](https://wasmcloud.com) | [Docs](https://wasmcloud.com/docs) | [GitHub](https://github.com/wasmCloud/wasmCloud)
+
+CNCF Incubating multi-tenant sandbox that provides a deny-by-default sandbox for agents, tools, MCP servers, functions, microservices and more with WebAssembly components, locally or on Kubernetes.
+
+- **Isolation:** WebAssembly components (Wasmtime)
+- **Key features:** Host interfaces granted per component, outbound HTTP allowlist per component, host directory allowlist, per-workload connection quotas, Kubernetes operator and custom resources, `wash` CLI for local development, embeddable Rust runtime (`wash-runtime`)
+- **Cold start:** Milliseconds
+- **Max session:** Millions per server
+- **Snapshots / Forking:** N/A - each execution can be a new isolated instance or long running 
+- **Stateful:** Yes (with volumes)
+- **GPU:** Yes - WebGPU, CUDA
+- **BYOC / Self-host:** Yes
+- **SDKs:** Rust, Go, TypeScript, CLI (`wash`)
+- **License:** Apache 2.0
+- **Pricing:** Free and open source
+
+---
+
 ## Closed Source
 
 ### [Baponi](https://baponi.ai)
@@ -575,6 +596,44 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 - **BYOC / Self-host:** Yes (Enterprise)
 - **SDKs:** Python (`platinum-sdk`), TypeScript (`@platinum-dev/sdk`), CLI (`@platinum-dev/cli`)
 - **Pricing:** Prepaid credits, no subscription; billed per second at $0.0324 per vCPU-hour and $0.0108 per GiB-hour of RAM
+
+---
+
+### [Cosmonic Desktop](https://cosmonic.com/desktop/)
+[Website](https://cosmonic.com/desktop/) | [Docs](https://cosmonic.com/docs/desktop/) | [GitHub](https://github.com/cosmonic-labs)
+
+Desktop app for Windows, Linux, and Mac that sandboxes AI agents, tools, MCP servers, and apps in isolated WebAssembly components on a developer's own machine.
+
+- **Isolation:** WebAssembly components on CNCF wasmCloud (built on Wasmtime)
+- **Key features:** Egress denied by default, per-host and per-folder grants, model credentials brokered by the app, sandboxed MCP servers, MCP server for coding agents, runs Codex, Goose and Pi, macOS, Windows and Linux.
+- **Cold start:** ~0.2 ms per component instance inside a running host
+- **Max session:** Millions per host
+- **Snapshots / Forking:** Yes
+- **Stateful:** Yes
+- **GPU:** WebGPU, CUDA, Ollama
+- **BYOC / Self-host:** Yes
+- **SDKs:** Cosmonic Agent SDK, Rust
+- **License:** Proprietary
+- **Pricing:** Free for personal use
+
+---
+
+### [Cosmonic Control](https://cosmonic.com/control/)
+[Website](https://cosmonic.com/control/) | [Docs](https://cosmonic.com/docs/architecture/) | [GitHub](https://github.com/cosmonic-labs)
+
+Kubernetes-native WebAssembly platform that runs agents, tools and MCP servers in separate sandboxes on any cluster. Run millions of agents per server.
+
+- **Isolation:** WebAssembly components on CNCF wasmCloud
+- **Key features:** Kubernetes custom resources and operator, credential brokering by host plugins, workload identity, egress denied by default, Kyverno and ValidatingAdmissionPolicy sets, built-in ingress, high availability, agent support (experimental)
+- **Cold start:** ~0.2 ms per component instance inside a running host (self-measured)
+- **Max session:** Millions
+- **Snapshots / Forking:** Yes
+- **Stateful:** Yes
+- **GPU:** Yes - WebGPU, CUDA
+- **BYOC / Self-host:** Yes - any cloud, including air-gapped
+- **SDKs:** Cosmonic Agent SDK, Rust
+- **License:** Proprietary
+- **Pricing:** Free tier; Enterprise pricing on request
 
 ---
 
