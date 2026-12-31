@@ -234,7 +234,7 @@ Open-source Linux desktop sandboxes for AI agents. Each agent gets a Docker cont
 - **BYOC / Self-host:** Yes
 - **SDKs:** CLI (`scrutifai` on npm); Python and TypeScript SDKs in the repository, not yet on PyPI or npm
 - **License:** AGPL 3.0 (server); MIT (CLI, SDKs, connectors)
-- **Pricing:** Free self-hosted; hosted free start (1 computer, 3 hours in the first 30 days); paid hosted plans coming soon, from £10/month
+- **Pricing:** Free self-hosted; hosted free start (1 computer, 3 hours in the first 30 days); paid hosted plans from £10/month
 
 ---
 
