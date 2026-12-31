@@ -217,6 +217,27 @@ Open-source CLI for sandboxed dev environments and AI coding agents. Sessions ru
 - **License:** Apache 2.0
 - **Pricing:** Free and open source (v0.5.4 public beta); "Minimal for Teams" listed as coming soon
 
+---
+
+### [ScrutifAI](https://scrutifai.com)
+[Website](https://scrutifai.com) | [Docs](https://github.com/scrutifai/scrutifai/tree/main/docs) | [GitHub](https://github.com/scrutifai/scrutifai)
+
+Open-source Linux desktop sandboxes for AI agents. Each agent gets a Docker container with a full desktop, controlled through MCP or a REST API.
+
+- **Isolation:** Docker containers (self-hosted edition)
+- **Key features:** XFCE desktop with Chromium and LibreOffice, live view of every screen, MCP server, REST API, teams of agents with a lead and workers, screen recordings, package downloads checked against the OpenSSF malicious-package list
+- **Cold start:** Not specified
+- **Max session:** Not specified
+- **Snapshots / Forking:** Not specified
+- **Stateful:** Yes (with volumes)
+- **GPU:** Yes (hosted: NVIDIA L4, beta; self-hosted: Windows with Docker Desktop on WSL 2)
+- **BYOC / Self-host:** Yes
+- **SDKs:** CLI (`scrutifai` on npm); Python and TypeScript SDKs in the repository, not yet on PyPI or npm
+- **License:** AGPL 3.0 (server); MIT (CLI, SDKs, connectors)
+- **Pricing:** Free self-hosted; hosted free start (1 computer, 3 hours in the first 30 days); paid hosted plans from £10/month
+
+---
+
 ## Closed Source
 
 ### [Baponi](https://baponi.ai)
