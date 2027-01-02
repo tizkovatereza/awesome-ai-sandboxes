@@ -578,6 +578,24 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [Geyzr](https://geyzr.com/agents)
+[Website](https://geyzr.com/agents) | [Docs](https://geyzr.com/docs) | [GitHub](https://github.com/geyzr)
+
+Linux sandboxes for AI agents, by the hour or in monthly plans of many boxes. Each box has its own disk and limits.
+
+- **Isolation:** Virtual machine with its own kernel, or container under gVisor; each offer says which
+- **Key features:** SSH access, copies a local project into a box and starts Codex or OpenCode there, MCP server with OAuth and a daily spending limit per app, list of sites a box may reach, firewall rules, disk snapshots and new boxes from them, desktop template in the browser, boxes can be turned off and keep their disk
+- **Cold start:** Not specified
+- **Max session:** Unlimited (until stopped, or the credit or a chosen limit is used up)
+- **Snapshots / Forking:** Yes (snapshot only)
+- **Stateful:** Yes
+- **GPU:** No
+- **BYOC / Self-host:** No
+- **SDKs:** CLI (`geyzr`), REST API, MCP server
+- **Pricing:** Prepaid with crypto; boxes from $0.004 per hour, plans from $4 per month
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
